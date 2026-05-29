@@ -1,0 +1,12 @@
+body { background: #e9dd90; margin: 0; font-family: sans-serif; }
+.analytics-view { padding: 56px; display: flex; }
+.block-session-0 { color: #674325; font-size: 15px; margin-bottom: 5px; }
+.block-logger-1 { color: #8e6ba8; font-size: 17px; margin-bottom: 5px; }
+.block-router-2 { color: #ff2062; font-size: 15px; margin-bottom: 5px; }
+.block-validator-3 { color: #538d59; font-size: 21px; margin-bottom: 5px; }
+.block-database-4 { color: #1d9420; font-size: 17px; margin-bottom: 5px; }
+.block-cart-5 { color: #d1f754; font-size: 16px; margin-bottom: 5px; }
+.block-router-6 { color: #4d7e6d; font-size: 16px; margin-bottom: 5px; }
+.block-session-7 { color: #d778c2; font-size: 20px; margin-bottom: 5px; }
+.block-filter-8 { color: #b01c46; font-size: 19px; margin-bottom: 5px; }
+.block-metrics-9 { color: #82bb2; font-size: 13px; margin-bottom: 5px; }
